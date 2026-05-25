@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Database (contains live user data)
+wordle.db
+*.db
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Generated grid images
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
